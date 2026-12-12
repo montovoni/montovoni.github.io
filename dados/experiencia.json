@@ -1,0 +1,26 @@
+{
+  "_como_usar": "Uma entrada por empresa, a mais recente primeiro. Datas no formato AAAA-MM. fim: null quando é o emprego atual. processos: arquivo em dados/ com a lista de processos da empresa (opcional).",
+  "empresas": [
+    {
+      "id": "tron",
+      "nome": "Tron Informática",
+      "site": "https://tron.com.br",
+      "local": "Aparecida de Goiânia, GO",
+      "area": "Escrita Fiscal",
+      "inicio": "2021-12",
+      "fim": null,
+      "processos": "dados/processos-tron.json",
+      "cargos": [
+        { "titulo": "Estágio em desenvolvimento de software", "inicio": "2021-12", "fim": "2023-10", "modalidade": "Presencial" },
+        { "titulo": "Desenvolvedor de software júnior", "inicio": "2023-11", "fim": "2026-01", "modalidade": "Tempo integral · Híbrido" },
+        { "titulo": "Desenvolvedor de software pleno A", "inicio": "2026-02", "fim": null, "modalidade": "Tempo integral · Híbrido" }
+      ],
+      "destaques": [
+        { "titulo": "Adequação Tributária.", "texto": "Implementação das novas regras da Reforma Tributária (CBS, IBS e IS), inclusive o novo cálculo do Simples Nacional, e da Redução Linear da LC 224/2025, garantindo conformidade antecipada do ERP." },
+        { "titulo": "Performance e Refatoração.", "texto": "Otimização de rotinas críticas do módulo fiscal, com reduções de até 98% no tempo de processamento." },
+        { "titulo": "Automação de Dados.", "texto": "Rotinas de importação de NFe, NFCe e NFS-e via XML, com aplicação rápida de adequações de Notas Técnicas (NT)." },
+        { "titulo": "Liderança Técnica.", "texto": "Implementações críticas de legislação e melhoria contínua junto ao time." }
+      ]
+    }
+  ]
+}

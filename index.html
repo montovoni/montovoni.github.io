@@ -7,23 +7,20 @@
 <meta name="description" content="Douglas Montovoni — Desenvolvedor Delphi Pleno. ERP e Automação Fiscal, especialista no módulo de Escrita Fiscal. Portfólio com 640+ tarefas: Reforma Tributária, SPED, Simples Nacional e performance.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<div class="scanline" aria-hidden="true"></div>
-
 <header class="nav">
   <div class="nav-inner">
-    <a href="#top" class="logo">douglas<span class="dot">.</span>montovoni</a>
+    <a href="#top" class="logo"><span class="logo-mark" aria-hidden="true"></span>Douglas Montovoni</a>
     <nav class="nav-links">
-      <a href="#sobre">Sobre</a>
       <a href="#stack">Stack</a>
       <a href="#experiencia">Experiência</a>
       <a href="#portfolio">Portfólio</a>
       <a href="#contato">Contato</a>
-      <a href="processos.html">Processos</a>
+      <a href="processos.html" class="nav-cta">Processos <span aria-hidden="true">→</span></a>
     </nav>
     <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false">
       <span></span><span></span><span></span>
@@ -35,33 +32,47 @@
 
   <section class="hero" id="sobre">
     <div class="hero-inner">
-      <p class="eyebrow reveal">// whoami</p>
-      <h1 class="reveal">
-        <span class="type-line" id="typeLine">Douglas <span class="accent">Montovoni</span></span>
-        <span class="cursor" id="cursor">&nbsp;</span>
-      </h1>
+      <p class="hero-tag reveal"><span class="dot-live"></span><span data-empresa-atual>Tron Informática · Escrita Fiscal</span></p>
+      <h1 class="reveal">Software fiscal que acompanha a legislação brasileira.</h1>
       <p class="hero-sub reveal">
-        <strong>Desenvolvedor Delphi Pleno</strong> - ERP e Automação Fiscal. Há 5 anos
-        construindo e sustentando o módulo de Escrita Fiscal que mantém empresas em dia
-        com o Fisco brasileiro.
+        Sou Douglas Montovoni, desenvolvedor Delphi Pleno. Há <span data-anos-desde="2021-12">5</span> anos construo e sustento o
+        módulo de Escrita Fiscal de um ERP que mantém empresas em dia com o Fisco.
       </p>
       <div class="hero-actions reveal">
-        <a href="#portfolio" class="btn btn-primary">Ver portfólio</a>
-        <a href="#experiencia" class="btn btn-ghost">Experiência</a>
-        <a href="#contato" class="btn btn-ghost">Contato</a>
+        <a href="#portfolio" class="btn btn-primary">Ver portfólio <span aria-hidden="true">→</span></a>
+        <a href="#contato" class="btn btn-ghost">Entrar em contato</a>
+      </div>
+      <p class="hero-note reveal">Delphi · Firebird · SPED · Reforma Tributária</p>
+    </div>
+
+    <div class="hero-window reveal">
+      <div class="window-bar">
+        <span class="window-dots"><i></i><i></i><i></i></span>
+        <span class="window-title">escrita-fiscal · dez/2021 → hoje</span>
+      </div>
+      <div class="window-body">
+        <div class="stats">
+          <div class="stat"><span class="stat-value">640+</span><span class="stat-label">tarefas atendidas</span></div>
+          <div class="stat"><span class="stat-value">380+</span><span class="stat-label">bugs de produção tratados</span></div>
+          <div class="stat"><span class="stat-value">80+</span><span class="stat-label">melhorias e otimizações</span></div>
+          <div class="stat"><span class="stat-value">6.400+</span><span class="stat-label">horas de desenvolvimento</span></div>
+        </div>
       </div>
     </div>
     <div class="hero-grid" aria-hidden="true"></div>
   </section>
 
   <section class="section" id="stack">
-    <p class="eyebrow reveal">// stack &amp; expertise</p>
+    <div class="section-head reveal">
+      <h2>Stack e especialidades</h2>
+      <p>As ferramentas e as regras fiscais com que trabalho todos os dias.</p>
+    </div>
 
     <div class="grid-cards">
 
       <article class="card reveal">
         <div class="card-head">
-          <h3><span class="pulse"></span> Delphi / Object Pascal</h3>
+          <h3>Delphi / Object Pascal</h3>
           <span class="badge badge-green">ATIVO</span>
         </div>
         <p>Desenvolvimento robusto e refatoração contínua de sistemas ERP em produção.</p>
@@ -69,7 +80,7 @@
 
       <article class="card reveal">
         <div class="card-head">
-          <h3><span class="pulse"></span> Firebird</h3>
+          <h3>Firebird</h3>
           <span class="badge badge-green">CONECTADO</span>
         </div>
         <p>Banco de dados principal - modelagem, tuning e integridade de regras fiscais.</p>
@@ -77,7 +88,7 @@
 
       <article class="card reveal">
         <div class="card-head">
-          <h3><span class="pulse"></span> Git</h3>
+          <h3>Git</h3>
           <span class="badge badge-green">SINCRONIZADO</span>
         </div>
         <p>Versionamento com controle rigoroso, checklists e esteiras de qualidade.</p>
@@ -85,7 +96,7 @@
 
       <article class="card reveal">
         <div class="card-head">
-          <h3><span class="pulse"></span> Escrita Fiscal</h3>
+          <h3>Escrita Fiscal</h3>
           <span class="badge badge-amber">MÓDULO CORE</span>
         </div>
         <p>Regras de negócio e gestão de todo o sistema envolvido na apuração fiscal.</p>
@@ -93,7 +104,7 @@
 
       <article class="card reveal">
         <div class="card-head">
-          <h3><span class="pulse"></span> SPED &amp; Obrigações</h3>
+          <h3>SPED &amp; Obrigações</h3>
           <span class="badge badge-green">VALIDADO</span>
         </div>
         <p>EFD ICMS/IPI, EFD-Contribuições e EFD-REINF, além de declarações estaduais como GIA, DIME e DIEF.</p>
@@ -101,7 +112,7 @@
 
       <article class="card reveal">
         <div class="card-head">
-          <h3><span class="pulse"></span> Performance SQL</h3>
+          <h3>Performance SQL</h3>
           <span class="badge badge-amber">OTIMIZADO</span>
         </div>
         <p>Análise de planos de execução no Firebird e reescrita de rotinas críticas, com ganhos de até 98% no tempo.</p>
@@ -111,105 +122,23 @@
   </section>
 
   <section class="section" id="experiencia">
-    <p class="eyebrow reveal">// experiência profissional</p>
-
-    <div class="exp-card reveal">
-      <div class="exp-top">
-        <div>
-          <p class="exp-note-id">NOTA DE EXPERIÊNCIA N° 001</p>
-          <h3>Tron Informática</h3>
-        </div>
-        <a href="https://tron.com.br" target="_blank" rel="noopener" class="pill-link">tron.com.br ↗</a>
-      </div>
-
-      <div class="exp-meta">
-        <div>
-          <span class="meta-label">CARGO</span>
-          <span class="meta-value">Desenvolvedor Delphi Pleno</span>
-        </div>
-        <div>
-          <span class="meta-label">MÓDULO</span>
-          <span class="meta-value">Escrita Fiscal</span>
-        </div>
-        <div>
-          <span class="meta-label">PERÍODO</span>
-          <span class="meta-value">5 anos - atual</span>
-        </div>
-        <div>
-          <span class="meta-label">SITUAÇÃO</span>
-          <span class="meta-value status">Em produção</span>
-        </div>
-      </div>
-
-      <ol class="exp-list">
-        <li>
-          <span class="num">01</span>
-          <div>
-            <strong>Adequação Tributária.</strong>
-            Implementação das novas regras da Reforma Tributária (CBS, IBS e IS), inclusive
-            o novo cálculo do Simples Nacional, e da Redução Linear da LC 224/2025,
-            garantindo conformidade antecipada do ERP.
-          </div>
-        </li>
-        <li>
-          <span class="num">02</span>
-          <div>
-            <strong>Performance e Refatoração.</strong>
-            Otimização de rotinas críticas do módulo fiscal, com reduções de até 98% no
-            tempo de processamento.
-          </div>
-        </li>
-        <li>
-          <span class="num">03</span>
-          <div>
-            <strong>Automação de Dados.</strong>
-            Rotinas de importação de NFe, NFCe e NFS-e via XML, com aplicação rápida de
-            adequações de Notas Técnicas (NT).
-          </div>
-        </li>
-        <li>
-          <span class="num">04</span>
-          <div>
-            <strong>Liderança Técnica.</strong>
-            Implementações críticas de legislação e melhoria contínua junto ao time.
-          </div>
-        </li>
-      </ol>
-
-      <div class="exp-footer">
-        <span>emitido em: <span id="issuedDate">hoje</span></span>
-        <span class="highlight">5 anos de experiência prática entregue</span>
-      </div>
+    <div class="section-head reveal">
+      <h2>Experiência</h2>
+      <p>Desenvolvimento e sustentação do módulo fiscal em produção.</p>
     </div>
+
+    <div class="exp-lista" id="experiencias" aria-live="polite"></div>
+    <noscript><p class="footnote">Ative o JavaScript para ver a experiência profissional.</p></noscript>
   </section>
 
   <section class="section" id="portfolio">
-    <p class="eyebrow reveal">// portfólio · dez/2021 → hoje</p>
-    <p class="section-lead reveal">
-      Levantamento do meu histórico de tarefas na Tron: correções em produção, melhorias,
-      adequações à legislação e otimizações no ERP fiscal, agrupadas por área.
-    </p>
-
-    <div class="stats reveal">
-      <div class="stat">
-        <span class="stat-value">640+</span>
-        <span class="stat-label">tarefas atendidas</span>
-      </div>
-      <div class="stat">
-        <span class="stat-value">380+</span>
-        <span class="stat-label">bugs de produção tratados</span>
-      </div>
-      <div class="stat">
-        <span class="stat-value">80+</span>
-        <span class="stat-label">melhorias e otimizações</span>
-      </div>
-      <div class="stat">
-        <span class="stat-value">6.400+</span>
-        <span class="stat-label">horas de desenvolvimento</span>
-      </div>
+    <div class="section-head reveal">
+      <h2>Portfólio</h2>
+      <p>Meu histórico de tarefas na Tron, de dez/2021 até hoje: correções em produção,
+      melhorias, adequações à legislação e otimizações no ERP fiscal.</p>
     </div>
 
-    <h3 class="sub-head reveal"><span class="prompt">$</span> tempo --por-area</h3>
+    <h3 class="sub-head reveal">Horas por área</h3>
 
     <ul class="bars reveal" aria-label="Distribuição das horas de desenvolvimento por área">
       <li class="bar-row">
@@ -264,7 +193,7 @@
       </li>
     </ul>
 
-    <h3 class="sub-head reveal"><span class="prompt">$</span> benchmark --antes --depois</h3>
+    <h3 class="sub-head reveal">Antes e depois</h3>
 
     <div class="perf-grid">
       <article class="perf-card reveal">
@@ -290,7 +219,7 @@
       </article>
     </div>
 
-    <h3 class="sub-head reveal"><span class="prompt">$</span> ls areas/</h3>
+    <h3 class="sub-head reveal">Áreas de atuação</h3>
 
     <div class="grid-cards areas">
 
@@ -377,14 +306,14 @@
 
     </div>
 
-    <h3 class="sub-head reveal"><span class="prompt">$</span> git log --por-ano</h3>
+    <h3 class="sub-head reveal">Ano a ano</h3>
 
     <ol class="timeline">
       <li class="reveal">
         <span class="tl-year">2021</span>
         <div>
           <span class="tl-count">dezembro</span>
-          <p>Entrada na Tron. Formação em Delphi, Firebird e nas regras do módulo Escrita Fiscal.</p>
+          <p>Entrada na Tron como estagiário. Formação em Delphi, Firebird e nas regras do módulo Escrita Fiscal.</p>
         </div>
       </li>
       <li class="reveal">
@@ -398,7 +327,7 @@
         <span class="tl-year">2023</span>
         <div>
           <span class="tl-count">127 tarefas</span>
-          <p>Revisão visual do Gerenciador Contábil, novos CST de ICMS, ICMS desonerado na auditoria de entradas, DIFAL, macros de integração contábil e importação automática pelo Tron Box.</p>
+          <p>Efetivação como desenvolvedor júnior em novembro. Revisão visual do Gerenciador Contábil, novos CST de ICMS, ICMS desonerado na auditoria de entradas, DIFAL, macros de integração contábil e importação automática pelo Tron Box.</p>
         </div>
       </li>
       <li class="reveal">
@@ -419,7 +348,7 @@
         <span class="tl-year">2026</span>
         <div>
           <span class="tl-count">188 tarefas até outubro</span>
-          <p>Reforma Tributária: serviço prestado com CBS/IBS, Simples Nacional com CBS/IBS e simulador. Redução Linear da LC 224/2025, NT 04/2025 da EFD-REINF, DIME-SC complementar e NFS-e Padrão Nacional.</p>
+          <p>Promoção a desenvolvedor pleno em fevereiro. Reforma Tributária: serviço prestado com CBS/IBS, Simples Nacional com CBS/IBS e simulador. Redução Linear da LC 224/2025, NT 04/2025 da EFD-REINF, DIME-SC complementar e NFS-e Padrão Nacional.</p>
         </div>
       </li>
     </ol>
@@ -433,19 +362,14 @@
     <a href="processos.html" class="btn btn-ghost proc-cta reveal">Ver todos os processos fechados por módulo →</a>
   </section>
 
-  <section class="section" id="contato">
-    <p class="eyebrow reveal">// contato</p>
-
-    <div class="terminal reveal">
-      <div class="terminal-bar">
-        <span class="terminal-dots"><i></i><i></i><i></i></span>
-      </div>
-      <div class="terminal-body">
-        <div class="contact-links">
-          <a href="mailto:douglas.dev@proton.me" class="pill">✉ douglas.dev@proton.me</a>
-          <a href="https://www.linkedin.com/in/montovoni/" target="_blank" rel="noopener" class="pill">in LinkedIn</a>
-          <a href="https://github.com/montovoni" target="_blank" rel="noopener" class="pill">⌘ GitHub</a>
-        </div>
+  <section class="section cta" id="contato">
+    <div class="cta-box reveal">
+      <h2>Vamos conversar.</h2>
+      <p>Para oportunidades, projetos ou dúvidas sobre o meu trabalho.</p>
+      <div class="hero-actions">
+        <a href="mailto:douglas.dev@proton.me" class="btn btn-primary">douglas.dev@proton.me <span aria-hidden="true">→</span></a>
+        <a href="https://www.linkedin.com/in/montovoni/" target="_blank" rel="noopener" class="btn btn-ghost">LinkedIn</a>
+        <a href="https://github.com/montovoni" target="_blank" rel="noopener" class="btn btn-ghost">GitHub</a>
       </div>
     </div>
   </section>
@@ -453,7 +377,15 @@
 </main>
 
 <footer class="site-footer">
-  <p>Douglas Montovoni</p>
+  <div class="footer-inner">
+    <p>Douglas Montovoni · Desenvolvedor Delphi</p>
+    <p class="footer-links">
+      <a href="https://www.linkedin.com/in/montovoni/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/montovoni" target="_blank" rel="noopener">GitHub</a>
+      <a href="mailto:douglas.dev@proton.me">E-mail</a>
+    </p>
+  </div>
+  <p class="wordmark" aria-hidden="true">Montovoni</p>
 </footer>
 
 <script src="script.js"></script>

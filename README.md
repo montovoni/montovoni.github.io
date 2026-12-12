@@ -6,13 +6,25 @@
 
 ## Estrutura
 
-- `index.html` - conteúdo e seções (Sobre, Stack, Experiência, Portfólio, Contato)
-- `processos.html` - links dos processos fechados no Redmine, agrupados por projeto e, na Escrita Fiscal, por módulo
-- `style.css` - tema escuro estilo terminal, acento verde-água
-- `script.js` - menu mobile, animação de revelação ao rolar, data dinâmica
+- `index.html` - seções (Sobre, Stack, Experiência, Portfólio, Contato)
+- `processos.html` + `processos.js` - processos fechados por empresa, com filtro por tipo e atalhos por módulo
+- `dados/experiencia.json` - empresas, cargos e destaques (a seção Experiência é montada a partir dele)
+- `dados/processos-tron.json` - processos da Tron Informática (número e tipo, agrupados por projeto e módulo)
+- `style.css` - tema escuro
+- `script.js` - menu mobile, animação ao rolar, seção Experiência e cálculo de períodos
+
+As páginas leem os arquivos de `dados/` com `fetch`, então precisam ser abertas por um servidor
+(GitHub Pages ou `py -m http.server`), não direto pelo arquivo.
 
 ## Editar conteúdo
 
-Os textos e links (e-mail, LinkedIn, GitHub) estão diretamente no `index.html`, dentro da seção `#contato` e nos cards de `#stack`/`#experiencia` - não há dados externos ou build step.
+**Nova empresa:** acrescente uma entrada no início de `empresas` em `dados/experiencia.json` e
+preencha `fim` (AAAA-MM) e o `fim` do último cargo da empresa anterior. Durações, "hoje", o cargo
+atual e os anos de carreira são calculados pelas datas.
 
-Os números da seção `#portfolio` (totais, percentuais por área e linha do tempo) foram levantados do histórico de tarefas e apontamentos de horas. Para atualizar, troque os valores no HTML; a largura de cada barra é o `--w` (percentual da área dividido pelo maior percentual).
+**Processos de outra empresa:** crie `dados/processos-<empresa>.json` no mesmo formato do arquivo da
+Tron (`link` com `{id}` no lugar do número) e informe o caminho em `processos` na empresa. Com mais
+de uma empresa, a página de processos mostra um seletor de empresa.
+
+Os textos e links de contato estão no `index.html`. Os números da seção `#portfolio` foram levantados
+do histórico de tarefas e apontamentos de horas da Tron; para atualizar, troque os valores no HTML.
